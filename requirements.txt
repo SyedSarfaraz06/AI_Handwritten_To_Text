@@ -1,0 +1,13 @@
+flask
+gunicorn
+google-generativeai
+python-dotenv
+markdown
+markdownify
+plotly
+pypandoc
+Pillow
+opencv-python
+numpy
+pandas
+PyMuPDF
